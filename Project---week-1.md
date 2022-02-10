@@ -23,3 +23,6 @@ Could haves:
 * Map met locaties van targets
 * Lijst met gebruikers/targets in de buurt
 
+## Desk research
+
+
