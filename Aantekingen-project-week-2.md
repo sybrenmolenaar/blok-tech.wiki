@@ -5,5 +5,5 @@
 - Releases
 
 - Branches maken en mergen
--- git checkout branchnaam
---
+**  git checkout branchnaam
+**
