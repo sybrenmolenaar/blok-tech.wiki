@@ -39,7 +39,8 @@ Muziek matching concept:
 * Wat uniek aan deze app is dat elke gebruiker een nummer hun account verbonden hebben dat je moet luisteren voordat je hun naar links of rechts kan swipen. Op deze manier luister je voor dat je een keuze over iemand maakt naar een nummer dat die persoon heel leuk of interessant vind.
 
 
-## Wireframes
+## Interface
+### Wireframes
 [See this Figma document for my wireframes](https://www.figma.com/file/5oTQkdow0Fp6IS4HsEX2vN/wireflowtech?node-id=0%3A1)
 
 ## Bronnen
