@@ -1,4 +1,4 @@
-## Ideas and concept
+## Ideas & concept
 ### Mogelijke doelgroepen
 * Extraverte studenten
 * Bordspel liefhebbers
