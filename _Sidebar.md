@@ -7,11 +7,11 @@
 
 ## Configuration
 * [Version Control](https://github.com/sybrenmolenaar/blok-tech/wiki/Version-Control)
-* [Text Editor]
-* [Command Line]
-* [Coding standards]
-* [Linters]
-* [Deployment]
+* [Text Editor](https://github.com/sybrenmolenaar/blok-tech/wiki/editor)
+* [Command Line](https://github.com/sybrenmolenaar/blok-tech/wiki/cli#command-line)
+* [Coding standards](https://github.com/sybrenmolenaar/blok-tech/wiki/standards#coding-standards)
+* [Linters](https://github.com/sybrenmolenaar/blok-tech/wiki/linters#linters)
+* [Deployment](https://github.com/sybrenmolenaar/blok-tech/wiki/deployment)
 ## Server-side
 * [Templating engine]
 * [Database structure]
