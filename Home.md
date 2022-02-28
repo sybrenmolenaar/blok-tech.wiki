@@ -43,6 +43,9 @@ Muziek matching concept:
 ### Wireframes
 [See this Figma document for my wireframes](https://www.figma.com/file/5oTQkdow0Fp6IS4HsEX2vN/wireflowtech?node-id=0%3A1)
 
+## Design & Styling
+
+
 ## Bronnen
 Preece, J. (2017, March 29). Clikd Dating App Review by Relationship Expert. James Preece. Geraadpleegd op , op 13 februari 2022, van https://www.jamespreece.com/clikd-dating-app-review/
 
