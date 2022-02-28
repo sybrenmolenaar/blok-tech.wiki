@@ -14,12 +14,12 @@
 * [Deployment](https://github.com/sybrenmolenaar/blok-tech/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/sybrenmolenaar/blok-tech/wiki/templating#templating)
-* [Database structure]
+* [Database structure](https://github.com/sybrenmolenaar/blok-tech/wiki/database)
 ## Client-side
-* [JavaScript concepts]
-* [Component]
+* [JavaScript concepts](https://github.com/sybrenmolenaar/blok-tech/wiki/javascript)
+* [Component](https://github.com/sybrenmolenaar/blok-tech/wiki/component)
 
 ## Meta 
-* [Feedback]
-* [Progress]
-* [Resources]
+* [Feedback](https://github.com/sybrenmolenaar/blok-tech/wiki/feedback#feedback)
+* [Progress](https://github.com/sybrenmolenaar/blok-tech/wiki/progress)
+* [Resources](https://github.com/sybrenmolenaar/blok-tech/wiki/resources)
