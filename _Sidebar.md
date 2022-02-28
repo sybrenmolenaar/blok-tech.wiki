@@ -1,8 +1,8 @@
 ## Concept
-* [Ideas & Concept]
-* [Job Stories]
-* [Requirements]
-* [Interface]
+* [Ideas & Concept](https://github.com/sybrenmolenaar/blok-tech/wiki/Ideas-&-Concept)
+* [Job Stories](https://github.com/sybrenmolenaar/blok-tech/wiki/story#job-story)
+* [Requirements](https://github.com/sybrenmolenaar/blok-tech/wiki/requirements)
+* [Interface]https:(//github.com/sybrenmolenaar/blok-tech/wiki/requirements)
 * [Design & Styling]
 
 ## Configuration
