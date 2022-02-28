@@ -12,20 +12,6 @@
 4. Wanneer ik gehandicapt ben en uit eten wil, wil ik weten waar in de buurt restaurants zijn die de beste faciliteiten voor mij hebben, zodat ik voorkom dat ik voor restaurant sta waar ik niet in kan.
 5. Wanneer ik een nieuw persoon wil ontmoeten, wil ik zo min mogelijk online hoeven chatten, zodat ik minder met mijn telefoon bezig ben, en zoveel mogelijk leuke momenten beleef en interessante mensen ontmoet.
 
-
-
-## Requirements 
-Must haves: 
-* Log-sign-up pagina's
-* Profielpagina van andere gebruiker
-* Persoonlijke profielpagina
-* Range settings
-* Settings pagina
-
-Could haves:
-* Map met locaties van targets
-* Lijst met gebruikers/targets in de buurt
-
 ## Desk research
 Muziek matching concept:
 ### CliKD:
