@@ -24,6 +24,9 @@ Muziek matching concept:
 * Werkt met swipe kaarten
 * Wat uniek aan deze app is dat elke gebruiker een nummer hun account verbonden hebben dat je moet luisteren voordat je hun naar links of rechts kan swipen. Op deze manier luister je voor dat je een keuze over iemand maakt naar een nummer dat die persoon heel leuk of interessant vind.
 
+Concepten job story 4:
+* Op de website van The Fork kan je zoeken naar restaurants in de buurt die toegankelijk zijn voor rolstoelgebruikers.
+* 
 
 ## Interface
 ### Wireframes
