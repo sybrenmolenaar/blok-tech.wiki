@@ -1,7 +1,9 @@
 ## Requirements 
 Must haves: 
-* Log-sign-up pagina's
+* Log-in/sign-up pagina's
 * Profielpagina van andere gebruiker
+* Zoekfunctie
+* Overzicht met gevonden objecten
 * Persoonlijke profielpagina
 * Range settings
 * Settings pagina
@@ -9,3 +11,4 @@ Must haves:
 Could haves:
 * Map met locaties van targets
 * Lijst met gebruikers/targets in de buurt
+
