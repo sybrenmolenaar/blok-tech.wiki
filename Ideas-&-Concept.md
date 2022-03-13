@@ -12,6 +12,7 @@ Ik begon dit blok met het bedenken van een aantal doelgroepen waar ik mijn conce
 Hierop volgde wat deskresearch naar concepten die er al zijn waar ik inspiratie op aan zou kunnen doen. 
 
 
+
 **Oorspronkelijke concept**
 ## Restaurant match
 Na nagedacht te hebben over verschillende concepten ben ik uitgekomen op het idee van mensen met een beperking matchen met een restaurant met goede toegang voor hun behoefte. Als developer en web designer vind ik het belangrijk om mijn ontwerp toegankelijk te maken voor iedereen, ook mensen met een beperking, daarom heb ik gekozen voor een onderwerp als dit. 
