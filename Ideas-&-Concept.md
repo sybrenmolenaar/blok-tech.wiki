@@ -1,9 +1,16 @@
 ## Ideas & concept
+
+Ik begon dit blok met het bedenken van een aantal doelgroepen waar ik mijn concept op zou kunnen baseren. Dit waren de volgende groepen:
+
 ### Mogelijke doelgroepen
 * Extraverte studenten
 * Bordspel liefhebbers
 * Muziek liefhebbers
 * Mensen met een handicap
+
+### Deskresearch
+Hierop volgde wat deskresearch naar concepten die er al zijn waar ik inspiratie op aan zou kunnen doen. 
+
 
 **Oorspronkelijke concept**
 ## Restaurant match
