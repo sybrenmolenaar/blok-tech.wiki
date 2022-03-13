@@ -1,1 +1,1 @@
-Welkom op de wiki van mijn project Tech! Hier vind je alle informatie over hoe ik tot mijn concept gekomen ben. 
+Welkom op de wiki van mijn project Tech! Hier vind je alle informatie over hoe ik tot mijn concept gekomen ben. Klik via de links in de sidebar hier rechts naar de verschillende pagina's. 
