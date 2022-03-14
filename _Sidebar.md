@@ -2,7 +2,7 @@
 * [Ideas & Concept](https://github.com/sybrenmolenaar/blok-tech/wiki/Ideas-&-Concept)
 * [Job Stories](https://github.com/sybrenmolenaar/blok-tech/wiki/Jobstories)
 * [Requirements](https://github.com/sybrenmolenaar/blok-tech/wiki/requirements)
-* [Interface](https://github.com/sybrenmolenaar/blok-tech/wiki/requirements)
+* [Interface](https://github.com/sybrenmolenaar/blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/sybrenmolenaar/blok-tech/wiki/Design-&-Styling)
 
 ## Configuration
