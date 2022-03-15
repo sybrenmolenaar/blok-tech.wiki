@@ -1,1 +1,1 @@
-hello
+Gezien mijn concept over openbaar vervoer gaat en mijn ontwerp gemaakt is voor dagelijks gebruik door mensen met een handicap heb ik gekozen mijn styling zo eenvoudig mogelijk te houden. 
