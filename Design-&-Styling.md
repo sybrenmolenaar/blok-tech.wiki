@@ -2,8 +2,8 @@ Gezien mijn concept over openbaar vervoer gaat en mijn ontwerp gemaakt is voor d
 
 Primaire kleur
 `#808080`◻️
-Secundair: wit
-`#FFFFFF` 
+Secundair: wit 
+`#FFFFFF` ▫️
 
 Buttons:
 border-radius= 3px
