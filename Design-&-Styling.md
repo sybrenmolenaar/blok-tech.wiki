@@ -10,3 +10,5 @@ border-radius= 3px
 
 Foto's:
 border-radius= 5px
+
+Kijk voor mijn wireflows in mijn figma page:
