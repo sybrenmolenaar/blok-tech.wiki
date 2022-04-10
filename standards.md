@@ -15,4 +15,5 @@ De opmaak van de code is heel belangrijk om de code overzichtelijk te laten zijn
 
 ## Bronnen
 [https://github.com/ryanmcdermott/clean-code-javascript#testing](https://github.com/ryanmcdermott/clean-code-javascript#testing)
+
 [https://www.oreilly.com/library/view/clean-code-a/9780136083238/](https://www.oreilly.com/library/view/clean-code-a/9780136083238/)
