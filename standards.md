@@ -14,6 +14,5 @@ Comments dragen ook bij aan het begrijpelijk maken van je code, voor jezelf maar
 De opmaak van de code is heel belangrijk om de code overzichtelijk te laten zijn. Door een formatter te gebruiker is je code altijd netjes en overzichtelijk. Ik gebruik Beautify.
 
 ## Bronnen
-[https://github.com/ryanmcdermott/clean-code-javascript#testing](https://github.com/ryanmcdermott/clean-code-javascript#testing)
-
+[https://github.com/ryanmcdermott/clean-code-javascript#testing](https://github.com/ryanmcdermott/clean-code-javascript#testing)  
 [https://www.oreilly.com/library/view/clean-code-a/9780136083238/](https://www.oreilly.com/library/view/clean-code-a/9780136083238/)
